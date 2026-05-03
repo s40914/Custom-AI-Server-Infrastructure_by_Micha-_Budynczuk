@@ -29,7 +29,8 @@ Projekt budowy dedykowanego serwera AI ("Home Lab") zoptymalizowanego pod kątem
 
 ##  Build Status: [In Progress]
 1. [x] Hardware Selection & Procurement
-2. [ ] Chassis Assembly (Dibond & Aluminum profiles)
-3. [ ] OS Installation (Ubuntu Server)
-4. [ ] NVIDIA CUDA & Docker Environment Setup
-5. [ ] Monitoring Dashboard (Grafana & Prometheus)
+2. [x] OS Image Preparation (Ubuntu 26.04 LTS downloaded)
+3. [ ] Chassis Assembly (Dibond & Aluminum profiles)
+4. [ ] OS Installation (Ubuntu Server)
+5. [ ] NVIDIA CUDA & Docker Environment Setup
+6. [ ] Monitoring Dashboard (Grafana & Prometheus)
